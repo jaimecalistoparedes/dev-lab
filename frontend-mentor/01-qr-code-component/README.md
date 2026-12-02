@@ -1,100 +1,86 @@
-# Frontend Mentor - QR code component
+# Frontend Mentor - QR code component solution
 
-![Design preview for the QR code component coding challenge](./preview.jpg)
+This is a solution to the [QR code component challenge on Frontend Mentor](https://www.frontendmentor.io/challenges/qr-code-component-iux_sIO_H), completed as the first milestone inside my continuous practice workspace (`dev-lab`).
 
-## Welcome! 👋
+## Table of contents
 
-Thanks for checking out this front-end coding challenge.
+- [Overview](#overview)
+  - [Screenshot](#screenshot)
+  - [Links](#links)
+- [My process](#my-process)
+  - [Built with](#built-with)
+  - [What I learned](#what-i-learned)
+  - [Continued development](#continued-development)
+  - [AI Collaboration](#ai-collaboration)
+- [Author](#author)
 
-[Frontend Mentor](https://www.frontendmentor.io) challenges help you improve your coding skills by building realistic projects.
+## Overview
 
-**To do this challenge, you need a basic understanding of HTML and CSS.**
+### Screenshot
 
-## The challenge
+![QR code component preview](./preview.jpg)
 
-Your challenge is to build out this QR code component and get it looking as close to the design as possible.
+### Links
 
-You can use any tools you like to help you complete the challenge. So if you've got something you'd like to practice, feel free to give it a go.
+- Solution Repository URL: [frontend-mentor/01-qr-code-component](https://github.com/jaimecalistoparedes/dev-lab/tree/main/frontend-mentor/01-qr-code-component)
+- Live Site URL: [Live Demo on GitHub Pages](https://jaimecalistoparedes.github.io/dev-lab/frontend-mentor/01-qr-code-component/)
 
-### Want some support on the challenge? 
+## My process
 
-[Join our community](https://www.frontendmentor.io/community) and ask questions in the **#help** channel.
+### Built with
 
-## Where to find everything
+- Semantic HTML5 markup (`<main>`, `<article>`, `<h1>`, `<p>`)
+- Vanilla CSS3 and Flexbox (`display: flex`, `flex-direction`, `gap`)
+- Responsive sizing using `max-width` and `min-height: 100vh`
+- Design inspection from Figma (spacing, typography, and shadow specs)
+- Google Fonts (*Outfit* typeface)
+- Manual Git CLI workflow and GitHub Pages deployment
 
-Your task is to build out the project to the designs inside the `/design` folder. You will find both a mobile and a desktop version of the design. 
+### What I learned
 
-The designs are in JPG static format. Using JPGs will mean that you'll need to use your best judgment for styles such as `font-size`, `padding` and `margin`. 
+I approached this project step by step: planning the layout boxes first, writing clean semantic HTML before touching any styles, and then building the CSS from global layout down to fine typography details.
 
-This is a Free+ challenge, so you can also download the Figma design file from the same place you got this starter code. Working from it gives you exact values for styles like `font-size`, `padding` and `margin`, and practice with professional tools.
+1. **Thinking in boxes and writing semantic HTML:**
+   Before styling anything, I broke the card down into logical containers: an outer card wrapper, the QR image placed directly inside (avoiding unnecessary extra wrappers), and a dedicated text container grouping the heading and paragraph. Instead of relying only on generic `<div>` tags, I used `<main>` for the primary page landmark and `<article>` to represent the self-contained card, paired with descriptive `alt` text explaining where the QR code leads.
 
-You will find all the required assets in the `/images` folder. The assets are already optimized.
+2. **Understanding the CSS Box Model and `box-sizing: border-box`:**
+   When I initially applied the `320px` card width from Figma along with `16px` horizontal padding, I noticed a visual "double padding" effect that made the card wider than intended. I learned that browsers default to `content-box`, which adds padding outside the declared width (`320 + 16 + 16 = 352px`). Switching to `box-sizing: border-box` keeps the outer width locked at `320px` and carves the padding inward, leaving `288px` of inner space where the `width: 100%` image fits naturally without manual math:
 
-There is also a `style-guide.md` file containing the information you'll need, such as color palette and fonts.
+   ```css
+   .main-container {
+     box-sizing: border-box;
+     max-width: 320px;
+     padding: 16px 16px 40px 16px;
+   }
 
-## Using AI coding assistants
+   .qr-code {
+     width: 100%;
+   }
+   ```
 
-We've included two files to help you if you're using AI coding assistants (like Claude, GitHub Copilot, Cursor, etc.) while working on this challenge:
+3. **Flexible dimensions over fixed heights and widths:**
+   I learned why setting a fixed `height` on text cards is risky (content can overflow if a user increases their browser font size) and why `max-width: 320px` allows the card to shrink gracefully on narrow screens. I also practiced choosing between `padding` and `margin` for mobile viewport safety: adding a subtle `16px` horizontal `padding` on the `body` keeps the card from touching screen edges on tiny devices without squeezing it on standard `375px` mobile screens.
 
-- `AGENTS.md` - Contains detailed instructions for AI assistants on how to help you with this challenge. It's tailored to this challenge's difficulty level, so the AI will provide guidance appropriate to your learning stage—offering more support for beginner challenges and encouraging more independence on advanced ones.
-- `CLAUDE.md` - A pointer file that directs Claude-based tools to the AGENTS.md instructions.
+4. **Full-screen Flexbox centering and translating Figma Auto Layout:**
+   To center the card vertically and horizontally on the `body`, I learned that the body needs both `min-height: 100vh` (so it spans the full viewport height while still being able to grow) and `margin: 0` (to remove the browser's default `8px` margin that caused a scrollbar). Inside the card, I translated Figma's Auto Layout spacing directly using `flex-direction: column` and `gap` (`24px` and `16px`), resetting the default margins on `<h1>` and `<p>` with `margin: 0` so they wouldn't stack on top of the flex gaps.
 
-**How to use them:** You don't need to do anything! These files are automatically detected by most AI coding tools. The AI will read them and adjust its behavior to be a better learning partner—guiding you toward solutions rather than just giving you the answers.
+5. **Manual Git workflow from the terminal:**
+   Instead of letting automated tools handle version control, I organized the `dev-lab` repository structure, placed `.gitignore` at the root to filter out macOS `.DS_Store` and `.fig` files, and ran the full Git CLI workflow myself (`git init`, `git status`, `git add .`, `git commit -m`, `git remote add origin`, and `git push -u origin main`) before publishing via GitHub Pages.
 
-**Note:** These files are designed to help you *learn*, not to do the work for you. The AI is instructed to ask questions, give hints, and explain concepts rather than writing complete solutions.
+### Continued development
 
-## Building your project
+- Make `box-sizing: border-box` second nature as part of my base CSS reset on every project.
+- Explore relative units (`rem`) vs. `px` for better scalability and accessibility.
+- Keep building muscle memory with terminal Git commands across upcoming challenges.
 
-Feel free to use any workflow that you feel comfortable with. Below is a suggested process, but do not feel like you need to follow these steps:
+### AI Collaboration
 
-1. Initialize your project as a public repository on [GitHub](https://github.com/). Creating a repo will make it easier to share your code with the community if you need help. If you're not sure how to do this, [have a read-through of this Try Git resource](https://try.github.io/).
-2. Configure your repository to publish your code to a web address. This will also be useful if you need some help during a challenge as you can share the URL for your project with your repo URL. There are a number of ways to do this, and we provide some recommendations below.
-3. Look through the designs to start planning out how you'll tackle the project. This step is crucial to help you think ahead for CSS classes to create reusable styles.
-4. Before adding any styles, structure your content with HTML. Writing your HTML first can help focus your attention on creating well-structured content.
-5. Write out the base styles for your project, including general content styles, such as `font-family` and `font-size`.
-6. Start adding styles to the top of the page and work down. Only move on to the next section once you're happy you've completed the area you're working on.
+I worked alongside **Gemini** (in Antigravity IDE) using a strict Socratic mentoring setup from the very first prompt, aligned with Frontend Mentor's `AGENTS.md` guidelines:
 
-## Deploying your project
+- **How I used it:** I explicitly asked never to be given code snippets or literal answers, requesting only guiding questions, conceptual analogies, and step-by-step code reviews.
+- **What worked well:** Writing 100% of the HTML, CSS, and Git commands myself helped me genuinely understand *why* layout behaviors happened (such as `content-box` vs. `border-box` and default browser margins) rather than copying code without processing it.
 
-As mentioned above, there are many ways to host your project for free. Our recommended hosts are:
+## Author
 
-- [GitHub Pages](https://pages.github.com/)
-- [Vercel](https://vercel.com/)
-- [Netlify](https://www.netlify.com/)
-
-You can host your site using one of these solutions or any of our other trusted providers. [Read more about our recommended and trusted hosts](https://www.frontendmentor.io/guides/hosting-your-solution).
-
-## Create a custom `README.md`
-
-We strongly recommend overwriting this `README.md` with a custom one. We've provided a template inside the [`README-template.md`](./README-template.md) file in this starter code.
-
-The template provides a guide for what to add. A custom `README` will help you explain your project and reflect on your learnings. Please feel free to edit our template as much as you like.
-
-Once you've added your information to the template, delete this file and rename the `README-template.md` file to `README.md`. That will make it show up as your repository's README file.
-
-## Submitting your solution
-
-Submit your solution on the platform for the rest of the community to see. Follow our ["Complete guide to submitting solutions"](https://www.frontendmentor.io/guides/how-to-submit-solutions) for tips on how to do this.
-
-Remember, if you're looking for feedback on your solution, be sure to ask questions when submitting it. The more specific and detailed you are with your questions, the higher the chance you'll get valuable feedback from the community.
-
-## Sharing your solution
-
-There are multiple places you can share your solution:
-
-1. Share your solution page in the **#finished-projects** channel of the [community](https://www.frontendmentor.io/community). 
-2. Share on [X (formerly Twitter)](https://x.com/frontendmentor) and mention **@frontendmentor**, including the repo and live URLs in your post. We'd love to take a look at what you've built and help share it around.
-3. Share your solution on [LinkedIn](https://www.linkedin.com/company/frontend-mentor/).
-4. Blog about your experience building your project. Writing about your workflow, technical choices, and talking through your code is a brilliant way to reinforce what you've learned. Great platforms to write on are [dev.to](https://dev.to/), [Hashnode](https://hashnode.com/), and [CodeNewbie](https://community.codenewbie.org/).
-
-We provide templates to help you share your solution once you've submitted it on the platform. Please do edit them and include specific questions when you're looking for feedback. 
-
-The more specific you are with your questions the more likely it is that another member of the community will give you feedback.
-
-## Got feedback for us?
-
-We love receiving feedback! We're always looking to improve our challenges and our platform. So if you have anything you'd like to mention, please email hi[at]frontendmentor[dot]io.
-
-This challenge is completely free. Please share it with anyone who will find it useful for practice.
-
-**Have fun building!** 🚀
+- GitHub - [@jaimecalistoparedes](https://github.com/jaimecalistoparedes)
+- Frontend Mentor - [@jaimecalistoparedes](https://www.frontendmentor.io/profile/jaimecalistoparedes)
