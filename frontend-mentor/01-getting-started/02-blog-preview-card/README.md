@@ -22,8 +22,8 @@ This is a solution to the [Blog preview card challenge on Frontend Mentor](https
 
 ### Links
 
-- Solution Repository URL: [frontend-mentor/02-blog-preview-card](https://github.com/jaimecalistoparedes/dev-lab/tree/main/frontend-mentor/02-blog-preview-card)
-- Live Site URL: [Live Demo on GitHub Pages](https://jaimecalistoparedes.github.io/dev-lab/frontend-mentor/02-blog-preview-card/)
+- Solution Repository URL: [frontend-mentor/01-getting-started/02-blog-preview-card](https://github.com/jaimecalistoparedes/dev-lab/tree/main/frontend-mentor/01-getting-started/02-blog-preview-card)
+- Live Site URL: [Live Demo on GitHub Pages](https://jaimecalistoparedes.github.io/dev-lab/frontend-mentor/01-getting-started/02-blog-preview-card/)
 
 ## My process
 

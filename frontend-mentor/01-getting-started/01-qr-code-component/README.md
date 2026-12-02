@@ -22,8 +22,8 @@ This is a solution to the [QR code component challenge on Frontend Mentor](https
 
 ### Links
 
-- Solution Repository URL: [frontend-mentor/01-qr-code-component](https://github.com/jaimecalistoparedes/dev-lab/tree/main/frontend-mentor/01-qr-code-component)
-- Live Site URL: [Live Demo on GitHub Pages](https://jaimecalistoparedes.github.io/dev-lab/frontend-mentor/01-qr-code-component/)
+- Solution Repository URL: [frontend-mentor/01-getting-started/01-qr-code-component](https://github.com/jaimecalistoparedes/dev-lab/tree/main/frontend-mentor/01-getting-started/01-qr-code-component)
+- Live Site URL: [Live Demo on GitHub Pages](https://jaimecalistoparedes.github.io/dev-lab/frontend-mentor/01-getting-started/01-qr-code-component/)
 
 ## My process
 
