@@ -1,0 +1,89 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 16px;
+  background-color: hsl(0, 0%, 8%);
+}
+
+main {
+  width: 100%;
+  max-width: 384px;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 24px;
+  width: 100%;
+  max-width: 384px;
+  padding: 40px;
+  font-family: "Inter", sans-serif;
+  background-color: hsl(0, 0%, 12%);
+  color: white;
+  border-radius: 12px;
+}
+
+.profile-pic {
+  height: 88px;
+  border-radius: 50%;
+}
+
+.name-location {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  text-align: center;
+}
+
+.title {
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.description {
+  font-size: 0.875rem;
+  font-weight: 700;
+  color: hsl(75, 94%, 57%);
+}
+
+.bio {
+  font-size: 0.875rem;
+  font-weight: 400;
+  text-align: center;
+}
+
+.links-container {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+  padding: 0;
+  list-style: none;
+}
+
+.links {
+  display: block;
+  padding: 12px;
+  font-size: 0.875rem;
+  font-weight: 700;
+  text-align: center;
+  text-decoration: none;
+  background-color: hsl(0, 0%, 20%);
+  color: white;
+  border-radius: 8px;
+}
+
+.links:hover,
+.links:focus {
+  background-color: hsl(75, 94%, 57%);
+  color: hsl(0, 0%, 12%);
+}
