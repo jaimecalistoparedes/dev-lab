@@ -27,7 +27,7 @@ Foundational path focused on semantic HTML landmarks, the CSS Box Model, Flexbox
 | :-: | :--- | :--- | :---: | :---: | :---: |
 | 01 | **QR code component** | Semantic HTML5, `border-box`, Flexbox centering | [Code](./frontend-mentor/01-getting-started/01-qr-code-component) | [Live Site](https://jaimecalistoparedes.github.io/dev-lab/frontend-mentor/01-getting-started/01-qr-code-component/) | ✅ Completed |
 | 02 | **Blog preview card** | `<time>`, `rem` units, hard offset shadows, `:hover`/`:focus` | [Code](./frontend-mentor/01-getting-started/02-blog-preview-card) | [Live Site](https://jaimecalistoparedes.github.io/dev-lab/frontend-mentor/01-getting-started/02-blog-preview-card/) | ✅ Completed |
-| 03 | **Social links profile** | Lists & anchor semantics, dark UI tokens, interactive states | [Code](./frontend-mentor/01-getting-started/03-social-links-profile) | — | 🚧 In Progress |
+| 03 | **Social links profile** | Lists & anchor semantics, dark UI tokens, interactive states | [Code](./frontend-mentor/01-getting-started/03-social-links-profile) | [Live Site](https://jaimecalistoparedes.github.io/dev-lab/frontend-mentor/01-getting-started/03-social-links-profile/) | ✅ Completed |
 
 ---
 
