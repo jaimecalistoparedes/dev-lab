@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+
+  <title>Frontend Mentor | Product preview card component</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,100..900;1,9..144,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap"
+    rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+  <main>
+
+    <article class="card-container">
+
+      <picture>
+        <source media="(min-width:40rem)" srcset="images/image-product-desktop.jpg">
+        <img class="main-picture" src="images/image-product-mobile.jpg"
+          alt="Square glass bottle of Gabrielle Chanel Paris perfume with golden liquid on a beige surface">
+      </picture>
+
+      <div class="content-container">
+
+        <div class="text-content">
+          <p class="category">
+            Perfume
+          </p>
+
+          <h1>
+            Gabrielle Essence Eau De Parfum
+          </h1>
+
+          <p class="text-description">
+            A floral, solar and voluptuous interpretation composed by Olivier Polge,
+            Perfumer-Creator for the House of CHANEL.
+          </p>
+        </div>
+
+
+        <div class="prices-container">
+          <p class="sale-price">
+            $149.99
+          </p>
+
+          <p class="real-price">
+            $169.99
+          </p>
+        </div>
+
+
+        <button class="btn">
+          <img src="images/icon-cart.svg" alt="">
+          Add to Cart
+        </button>
+
+      </div>
+
+    </article>
+
+  </main>
+</body>
+
+</html>

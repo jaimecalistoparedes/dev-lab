@@ -9,11 +9,13 @@ Every project in this repository is built from scratch, translating Figma design
 ```text
 dev-lab/
 └── frontend-mentor/
-    └── 01-getting-started/
-        ├── 01-qr-code-component/
-        ├── 02-blog-preview-card/
-        ├── 03-social-links-profile/
-        └── 04-recipe-page/
+    ├── 01-getting-started/
+    │   ├── 01-qr-code-component/
+    │   ├── 02-blog-preview-card/
+    │   ├── 03-social-links-profile/
+    │   └── 04-recipe-page/
+    └── 02-building-responsive-layouts/
+        └── 01-product-preview-card-component/
 ```
 
 ---
@@ -30,6 +32,14 @@ Foundational path focused on semantic HTML landmarks, the CSS Box Model, Flexbox
 | 02 | **Blog preview card** | `<time>`, `rem` units, hard offset shadows, `:hover`/`:focus` | [Code](./frontend-mentor/01-getting-started/02-blog-preview-card) | [Live Site](https://jaimecalistoparedes.github.io/dev-lab/frontend-mentor/01-getting-started/02-blog-preview-card/) | Completed |
 | 03 | **Social links profile** | Lists & anchor semantics, dark UI tokens, interactive states | [Code](./frontend-mentor/01-getting-started/03-social-links-profile) | [Live Site](https://jaimecalistoparedes.github.io/dev-lab/frontend-mentor/01-getting-started/03-social-links-profile/) | Completed |
 | 04 | **Recipe page** | Sections, `<ol>` / `<ul>`, `<table>`, CSS variables, `@media` | [Code](./frontend-mentor/01-getting-started/04-recipe-page) | [Live Site](https://jaimecalistoparedes.github.io/dev-lab/frontend-mentor/01-getting-started/04-recipe-page/) | Completed |
+
+### 02. Building Responsive Layouts
+
+Path focused on mobile-first workflows, responsive images (`<picture>`), and transitioning layouts cleanly across breakpoints with media queries.
+
+| # | Challenge | Key Focus | Code | Live Demo | Status |
+| :-: | :--- | :--- | :---: | :---: | :---: |
+| 01 | **Product preview card component** | Mobile-first, `<picture>`, Flexbox, `@media (min-width: 40rem)` | [Code](./frontend-mentor/02-building-responsive-layouts/01-product-preview-card-component) | [Live Site](https://jaimecalistoparedes.github.io/dev-lab/frontend-mentor/02-building-responsive-layouts/01-product-preview-card-component/) | Completed |
 
 ---
 

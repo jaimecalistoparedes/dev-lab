@@ -1,0 +1,146 @@
+:root {
+
+  --green-500: hsl(158, 36%, 37%);
+  --green-700: hsl(158, 42%, 18%);
+
+  --black: hsl(212, 21%, 14%);
+  --grey: hsl(228, 12%, 48%);
+  --cream: hsl(30, 38%, 92%);
+  --white: hsl(0, 0%, 100%);
+
+  --montserrat: "Montserrat", sans-serif;
+  --fraunces: "Fraunces", serif;
+
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 16px;
+  font-family: var(--montserrat);
+  font-size: 0.875rem;
+  font-weight: 500;
+  background-color: var(--cream);
+  color: var(--grey);
+}
+
+.card-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  max-width: 350px;
+  background-color: var(--white);
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.main-picture {
+  display: block;
+  width: 100%;
+}
+
+.content-container {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding: 32px;
+}
+
+.text-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 24px;
+}
+
+.category {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.3125rem;
+}
+
+h1 {
+  font-family: var(--fraunces);
+  font-size: 2rem;
+  line-height: 100%;
+  color: var(--black);
+}
+
+.text-description {
+  font-weight: 500;
+  line-height: 160%;
+}
+
+.prices-container {
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  font-family: var(--fraunces);
+}
+
+.sale-price {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--green-500);
+}
+
+.real-price {
+  font-family: var(--montserrat);
+  font-size: 0.8125rem;
+  font-weight: 500;
+  text-decoration: line-through;
+
+}
+
+.btn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 8px;
+  padding: 16px 32px;
+  font-family: var(--montserrat);
+  font-size: 0.875rem;
+  font-weight: 700;
+  border: none;
+  background-color: var(--green-500);
+  color: var(--white);
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.btn:hover,
+.btn:focus {
+  background-color: var(--green-700);
+}
+
+@media (min-width: 40rem) {
+  .card-container {
+    flex-direction: row;
+    align-items: stretch;
+    max-width: 37.5rem;
+  }
+
+  picture {
+    width: 50%;
+  }
+
+  .main-picture {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .content-container {
+    width: 50%;
+  }
+}
