@@ -117,3 +117,38 @@ img {
   margin-top: 2rem;
   align-self: flex-end;
 }
+
+@media (min-width: 64rem) {
+  .header-container {
+    max-width: 33.75rem;
+  }
+
+  .header-container h1 {
+    font-size: 2.25rem;
+  }
+
+  .content-container {
+    max-width: 69.375rem;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-areas: "supervisor builder calculator" "supervisor karma calculator" 
+  }
+
+  .card-supervisor {
+    grid-area: supervisor;
+    align-self: center;
+  }
+
+  .card-builder {
+    grid-area: builder;
+  }
+
+  .card-karma {
+    grid-area: karma;
+  }
+
+  .card-calculator {
+    grid-area: calculator;
+    align-self: center;
+  }
+}
