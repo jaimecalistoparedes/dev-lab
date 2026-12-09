@@ -15,7 +15,8 @@ dev-lab/
     │   ├── 03-social-links-profile/
     │   └── 04-recipe-page/
     └── 02-building-responsive-layouts/
-        └── 01-product-preview-card-component/
+        ├── 01-product-preview-card-component/
+        └── 02-four-card-feature-section/
 ```
 
 ---
@@ -40,6 +41,7 @@ Path focused on mobile-first workflows, responsive images (`<picture>`), and tra
 | # | Challenge | Key Focus | Code | Live Demo | Status |
 | :-: | :--- | :--- | :---: | :---: | :---: |
 | 01 | **Product preview card component** | Mobile-first, `<picture>`, Flexbox, `@media (min-width: 40rem)` | [Code](./frontend-mentor/02-building-responsive-layouts/01-product-preview-card-component) | [Live Site](https://jaimecalistoparedes.github.io/dev-lab/frontend-mentor/02-building-responsive-layouts/01-product-preview-card-component/) | Completed |
+| 02 | **Four card feature section** | Mobile-first, Flexbox, CSS Grid (`grid-template-areas`), `@media (min-width: 64rem)` | [Code](./frontend-mentor/02-building-responsive-layouts/02-four-card-feature-section) | [Live Site](https://jaimecalistoparedes.github.io/dev-lab/frontend-mentor/02-building-responsive-layouts/02-four-card-feature-section/) | Completed |
 
 ---
 

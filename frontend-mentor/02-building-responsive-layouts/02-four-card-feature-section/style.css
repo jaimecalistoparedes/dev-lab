@@ -131,7 +131,7 @@ img {
     max-width: 69.375rem;
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    grid-template-areas: "supervisor builder calculator" "supervisor karma calculator" 
+    grid-template-areas: "supervisor builder calculator" "supervisor karma calculator";
   }
 
   .card-supervisor {
@@ -139,7 +139,7 @@ img {
     align-self: center;
   }
 
-  .card-builder {
+  .card-team-builder {
     grid-area: builder;
   }
 
