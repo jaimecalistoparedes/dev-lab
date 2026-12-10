@@ -163,3 +163,47 @@ article blockquote {
 .kira-card header div p:last-child {
   color: var(--grey-400);
 }
+
+@media (min-width: 64rem) {
+  body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .cards-container {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-areas: "daniel daniel jonathan kira" "jeanette patrick patrick kira";
+    width: 100%;
+    max-width: 69.375rem;
+  }
+
+  article {
+    max-width: none;
+  }
+
+  .daniel-card {
+    grid-area: daniel;
+    background-image: url(images/bg-pattern-quotation.svg);
+    background-repeat: no-repeat;
+    background-position: top right 5rem;
+
+  }
+
+  .jonathan-card {
+    grid-area: jonathan;
+  }
+
+  .kira-card {
+    grid-area: kira;
+  }
+
+  .jeanette-card {
+    grid-area: jeanette;
+  }
+
+  .patrick-card {
+    grid-area: patrick;
+  }
+}

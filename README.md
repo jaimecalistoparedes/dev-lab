@@ -16,7 +16,8 @@ dev-lab/
     │   └── 04-recipe-page/
     └── 02-building-responsive-layouts/
         ├── 01-product-preview-card-component/
-        └── 02-four-card-feature-section/
+        ├── 02-four-card-feature-section/
+        └── 03-testimonials-grid-section/
 ```
 
 ---
@@ -42,6 +43,7 @@ Path focused on mobile-first workflows, responsive images (`<picture>`), and tra
 | :-: | :--- | :--- | :---: | :---: | :---: |
 | 01 | **Product preview card component** | Mobile-first, `<picture>`, Flexbox, `@media (min-width: 40rem)` | [Code](./frontend-mentor/02-building-responsive-layouts/01-product-preview-card-component) | [Live Site](https://jaimecalistoparedes.github.io/dev-lab/frontend-mentor/02-building-responsive-layouts/01-product-preview-card-component/) | Completed |
 | 02 | **Four card feature section** | Mobile-first, Flexbox, CSS Grid (`grid-template-areas`), `@media (min-width: 64rem)` | [Code](./frontend-mentor/02-building-responsive-layouts/02-four-card-feature-section) | [Live Site](https://jaimecalistoparedes.github.io/dev-lab/frontend-mentor/02-building-responsive-layouts/02-four-card-feature-section/) | Completed |
+| 03 | **Testimonials grid section** | `.sr-only`, DRY `article` rules, `<blockquote>`, 4×2 CSS Grid (`grid-template-areas`) | [Code](./frontend-mentor/02-building-responsive-layouts/03-testimonials-grid-section) | [Live Site](https://jaimecalistoparedes.github.io/dev-lab/frontend-mentor/02-building-responsive-layouts/03-testimonials-grid-section/) | Completed |
 
 ---
 
