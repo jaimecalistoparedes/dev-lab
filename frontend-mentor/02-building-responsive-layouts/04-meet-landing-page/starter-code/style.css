@@ -106,11 +106,17 @@ header {
   gap: 0.5rem;
   width: 100%;
   padding: 4rem 0 2rem 0;
+  overflow: hidden;
 }
 
 .combined {
   gap: 3rem;
   width: 100%;
+}
+
+.hero-left,
+.hero-right {
+  display: none;
 }
 
 .hero-image {
@@ -213,7 +219,111 @@ footer a span {
   color: var(--purple-300);
 }
 
+/* === Tablet (768px+) === */
 
-footer a span {
-  color: var(--purple-300);
+@media (min-width: 48rem) {
+  /* Hero */
+  .combined {
+    gap: 4.5rem;
+  }
+
+  .text-content {
+    max-width: 28rem;
+  }
+
+  .text-content h1 {
+    font-size: 3rem;
+  }
+
+  .links {
+    flex-direction: row;
+    white-space: nowrap;
+  }
+
+  /* Main Content */
+  .grid-container {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.5rem;
+  }
+
+  .main-content-text,
+  .main-content-text h2,
+  .footer-text h2 {
+    max-width: 31.5rem;
+  }
+
+  .main-content-text h2,
+  .footer-text h2 {
+    font-size: 2.5rem;
+  }
+
+  /* Footer */
+  .footer-text {
+    background-image: linear-gradient(rgba(77, 150, 169, 0.9), rgba(77, 150, 169, 0.9)), url(assets/tablet/image-footer.jpg);
+  }
+
+  .footer-text p {
+    max-width: 28rem;
+  }
+}
+
+/* === Desktop (1200px+) === */
+
+@media (min-width: 75rem) {
+  /* Hero */
+  .combined {
+    flex-direction: row;
+    justify-content: space-between;
+  }
+
+  .hero-image {
+    display: none;
+  }
+
+  .hero-left,
+  .hero-right {
+    display: block;
+  }
+
+  .hero-left {
+    margin-left: -2rem;
+  }
+
+  .hero-right {
+    margin-right: -2rem;
+  }
+
+  .text-content {
+    flex-shrink: 0;
+    padding: 0;
+  }
+
+  .text-content h1 {
+    font-size: 4rem;
+  }
+
+  /* Main Content */
+  .grid-container {
+    gap: 2rem;
+    max-width: 70rem;
+  }
+
+  /* Footer */
+  .footer-text {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 7rem max(2rem, calc((100% - 70rem) / 2));
+    text-align: left;
+    background-image: linear-gradient(rgba(77, 150, 169, 0.9), rgba(77, 150, 169, 0.9)), url(assets/desktop/image-footer.jpg);
+  }
+
+  .footer-text h2,
+  .footer-text p {
+    max-width: 25rem;
+  }
+
+  .footer-text a {
+    white-space: nowrap;
+  }
 }
