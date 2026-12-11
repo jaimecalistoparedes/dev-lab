@@ -1,0 +1,219 @@
+/* === Variables & Reset === */
+
+:root {
+  --cyan-600: #4D96A9;
+  --cyan-300: #8FE3F9;
+  --purple-600: #855FB1;
+  --purple-300: #D9B8FF;
+  --slate-900: #28283D;
+  --slate-600: #87879D;
+  --slate-300: #D1D1DF;
+  --white: #FAFAFA;
+
+  --red-hat-display: "Red Hat Display", sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--red-hat-display);
+  line-height: 150%;
+  color: var(--slate-600);
+  background-color: var(--white);
+}
+
+/* === Shared Layout & Typography === */
+
+.hero,
+.combined,
+.hero-image,
+.text-content,
+.links,
+.main-content,
+.main-content-text,
+footer,
+.footer-text {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.main-content-text h2,
+.footer-text h2 {
+  font-size: 2rem;
+  font-weight: 900;
+  line-height: 110%;
+}
+
+/* === Reusable Components === */
+
+a {
+  padding: 1rem 2.5rem;
+  font-size: 1rem;
+  font-weight: 900;
+  text-decoration: none;
+  color: var(--white);
+  background-color: var(--purple-600);
+  border-radius: 1.8125rem;
+}
+
+a:hover {
+  background-color: #B18BDD;
+}
+
+.step-number {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 3.5rem;
+  height: 3.5rem;
+  margin-top: 5rem;
+  font-weight: 900;
+  color: var(--slate-600);
+  background-color: var(--white);
+  border: 1px solid var(--slate-300);
+  border-radius: 50%;
+}
+
+.step-number::before {
+  content: "";
+  position: absolute;
+  bottom: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 1px;
+  height: 5rem;
+  background-color: var(--slate-300);
+}
+
+/* === Header === */
+
+header {
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  padding: 3rem 5rem 0 5rem;
+}
+
+/* === Hero === */
+
+.hero {
+  gap: 0.5rem;
+  width: 100%;
+  padding: 4rem 0 2rem 0;
+}
+
+.combined {
+  gap: 3rem;
+  width: 100%;
+}
+
+.hero-image {
+  width: 100%;
+  overflow: hidden;
+}
+
+.hero-image img {
+  width: 115%;
+  height: auto;
+}
+
+.text-content {
+  gap: 1.5rem;
+  max-width: 23.4375rem;
+  padding: 0 2rem;
+  text-align: center;
+}
+
+.text-content h1 {
+  font-size: 2.5rem;
+  font-weight: 900;
+  line-height: 110%;
+  color: var(--slate-900);
+}
+
+.links {
+  gap: 1rem;
+}
+
+.text-content a:first-child {
+  background-color: var(--cyan-600);
+}
+
+.text-content a:first-child:hover {
+  background-color: #71C0D4;
+}
+
+.text-content a:first-child span {
+  color: var(--cyan-300);
+}
+
+/* === Main Content === */
+
+.main-content {
+  gap: 4rem;
+  padding: 2rem 2rem 4rem 2rem;
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  width: 100%;
+}
+
+.grid-container img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 0.5rem;
+}
+
+.main-content-text {
+  gap: 2rem;
+  text-align: center;
+}
+
+.main-content-text p:first-child {
+  font-size: 0.75rem;
+  font-weight: 900;
+  letter-spacing: 0.25rem;
+  text-transform: uppercase;
+  color: var(--cyan-600);
+}
+
+.main-content-text h2 {
+  color: var(--slate-900);
+}
+
+/* === Footer === */
+
+footer .step-number {
+  z-index: 1;
+  margin-bottom: -1.75rem;
+}
+
+.footer-text {
+  gap: 1.5rem;
+  width: 100%;
+  padding: 4rem 2rem;
+  text-align: center;
+  color: var(--white);
+  background-image: linear-gradient(rgba(77, 150, 169, 0.9), rgba(77, 150, 169, 0.9)), url(assets/mobile/image-footer.jpg);
+  background-size: cover;
+  background-position: center;
+}
+
+footer a span {
+  color: var(--purple-300);
+}
+
+
+footer a span {
+  color: var(--purple-300);
+}
