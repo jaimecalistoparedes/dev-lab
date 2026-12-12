@@ -14,11 +14,13 @@ dev-lab/
     │   ├── 02-blog-preview-card/
     │   ├── 03-social-links-profile/
     │   └── 04-recipe-page/
-    └── 02-building-responsive-layouts/
-        ├── 01-product-preview-card-component/
-        ├── 02-four-card-feature-section/
-        ├── 03-testimonials-grid-section/
-        └── 04-meet-landing-page/
+    ├── 02-building-responsive-layouts/
+    │   ├── 01-product-preview-card-component/
+    │   ├── 02-four-card-feature-section/
+    │   ├── 03-testimonials-grid-section/
+    │   └── 04-meet-landing-page/
+    └── standalone-challenges/
+        └── order-summary-component-main/
 ```
 
 ---
@@ -46,6 +48,16 @@ Path focused on mobile-first workflows, responsive images (`<picture>`), and tra
 | 02 | **Four card feature section** | Mobile-first, Flexbox, CSS Grid (`grid-template-areas`), `@media (min-width: 64rem)` | [Code](./frontend-mentor/02-building-responsive-layouts/02-four-card-feature-section) | [Live Site](https://jaimecalistoparedes.github.io/dev-lab/frontend-mentor/02-building-responsive-layouts/02-four-card-feature-section/) | Completed |
 | 03 | **Testimonials grid section** | `.sr-only`, DRY `article` rules, `<blockquote>`, 4×2 CSS Grid (`grid-template-areas`) | [Code](./frontend-mentor/02-building-responsive-layouts/03-testimonials-grid-section) | [Live Site](https://jaimecalistoparedes.github.io/dev-lab/frontend-mentor/02-building-responsive-layouts/03-testimonials-grid-section/) | Completed |
 | 04 | **Meet landing page** | Mobile-first, `::before` step dividers, CSS Grid + Flexbox, 3-breakpoint responsive layout | [Code](./frontend-mentor/02-building-responsive-layouts/04-meet-landing-page/starter-code) | [Live Site](https://jaimecalistoparedes.github.io/dev-lab/frontend-mentor/02-building-responsive-layouts/04-meet-landing-page/starter-code/) | Completed |
+
+---
+
+### Standalone Challenges
+
+Independent challenges built solo to reinforce HTML & CSS fundamentals outside the numbered learning paths.
+
+| # | Challenge | Key Focus | Code | Live Demo | Status |
+| :-: | :--- | :--- | :---: | :---: | :---: |
+| 01 | **Order summary card** | Solo build, semantic HTML5, DRY Flexbox, layered SVG wave background, `@media (min-width: 48rem)` | [Code](./frontend-mentor/standalone-challenges/order-summary-component-main) | [Live Site](https://jaimecalistoparedes.github.io/dev-lab/frontend-mentor/standalone-challenges/order-summary-component-main/) | Completed |
 
 ---
 
